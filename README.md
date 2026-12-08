@@ -23,6 +23,10 @@ It features:
   * Vote summary
   * Translations _(including English and Traditional Chinese for Taiwan. [Contributions welcome!](#im-a-user-and-want-to-contribute-translations))_
  
+Player and spectator roles are saved per tab, so the same person can play in one
+tab and spectate in another without changing either tab's role after a reload.
+The saved browser preference remains the default for a new tab.
+
 It does not have fancy features like issues management, Jira integration or timers.
 
 ## Screenshots
@@ -165,7 +169,7 @@ python -m unittest discover -s test -v
 > ```
 > </details>
 
-First make sure that [Node.js](https://nodejs.org/en/) 26.13.0 and npm 12.2.1 are installed (see `angular/.nvmrc`).
+First make sure that [Node.js](https://nodejs.org/en/) 26.14.0 and npm 12.2.3 are installed (see `angular/.nvmrc`).
 Then, install dependencies and launch the development server
 
 ```sh
