@@ -1,93 +1,94 @@
 {
   "translation-hints": {
-    "game": "In the project, it's \"game\" as in \"a game of chess\", not as in \"a party game\"."
+    "game": "En aquest projecte, game fa referència a una sessió d'estimació amb rondes de votació."
   },
   "navbar": {
     "appTitle": "Self-Host Planning Poker",
-    "appIcon": "Application icon",
-    "homeLink": "Homepage",
+    "appIcon": "Icona de l'aplicació",
+    "homeLink": "Inici",
     "playerInfo": {
-      "spectator": "Spectator",
+      "spectator": "Observador",
       "actions": {
-        "editPlayerName": "Edit your name"
+        "editPlayerName": "Edita el teu nom"
       },
       "cancel": "{{buttons.cancel}}"
     },
     "gameInfo": {
-      "editTitle": "Edit game",
+      "editTitle": "Edita la sessió",
       "cancel": "{{buttons.cancel}}"
     },
     "gameName": {
-      "copy-toast": "Game's link copied to clipboard"
+      "copy-toast": "S'ha copiat l'enllaç de la sessió al porta-retalls"
     },
     "qrCodeModal": {
-      "title": "Scan to join"
+      "title": "Escaneja el codi per unir-t'hi"
     }
   },
   "gameForm": {
-    "name-label": "Game's name",
-    "name-placeholder": "Backlog Review Team Pizza",
-    "deck-label": "Game's deck",
-    "createButton-label": "Create new game",
+    "name-label": "Nom de la sessió",
+    "name-placeholder": "Planificació de l'esprint — Equip de desenvolupament",
+    "deck-label": "Baralla de cartes",
+    "createButton-label": "Crea una sessió nova",
     "updateButton-label": "{{buttons.update}}"
   },
   "deckNames": {
     "FIBONACCI": "Fibonacci",
-    "MODIFIED_FIBONACCI": "Modified Fibonacci",
-    "POWERS": "Powers of 2",
-    "TRUST_VOTE": "Trust Vote",
-    "T_SHIRTS": "T-Shirt Sizes"
+    "MODIFIED_FIBONACCI": "Fibonacci modificat",
+    "POWERS": "Potències de 2",
+    "TRUST_VOTE": "Vot de confiança",
+    "T_SHIRTS": "Talles de samarreta"
   },
   "ongoingGame": {
     "page-title": "Planning Poker {{gameName}}"
   },
   "setUsername": {
-    "page-title": "Please enter your name before joining the game"
+    "page-title": "Introdueix el teu nom abans d'unir-te a la sessió"
   },
   "playerName-form": {
     "username-placeholder": "John",
-    "joinButton-label": "Join the game",
+    "joinButton-label": "Uneix-te a la sessió",
     "updateButton-label": "{{buttons.update}}"
   },
   "turnSummary": {
-    "average-label": "Average:",
-    "agreement-label": "Agreement:",
-    "votes-label": "{{votes}} Votes"
+    "average-label": "Mitjana:",
+    "agreement-label": "Grau d'acord:",
+    "votes-label": "{{votes}} vots"
   },
   "buttons": {
-    "edit": "Edit game info",
-    "save": "Save",
-    "cancel": "Cancel",
-    "update": "Update",
-    "close": "Close",
-    "reveal": "Reveal cards",
-    "newTurn": "New turn",
-    "link": "Copy link to join game",
-    "qrcode": "Display QR code to join game"
+    "edit": "Edita la informació de la sessió",
+    "save": "Desa",
+    "cancel": "Cancel·la",
+    "update": "Actualitza",
+    "close": "Tanca",
+    "reveal": "Mostra les cartes",
+    "newTurn": "Ronda següent",
+    "link": "Copia l'enllaç per unir-t'hi",
+    "qrcode": "Mostra el codi QR per unir-t'hi"
   },
   "playerState": {
-    "spectator": "Spectator",
-    "player": "Player"
+    "spectator": "Observador",
+    "player": "Participant"
   },
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "License"
+    "license": "Llicència",
+    "language": "Llengua"
   },
   "errors": {
-    "disconnect": "Disconnected from game. Reason: \"{{reason}}\". Will reconnect in {{delay}}s...",
-    "0": "Error: \"{{message}}\"",
-    "4001": "You have selected a deck that does not exist.",
-    "4002": "Somehow, you are trying to do an action on a game that is not ongoing.",
-    "4003": "Somehow, you are trying to do an action on a game you are not part of.",
-    "4004": "This game does not exist.",
-    "4005": "The card you have picked is not an acceptable value of the current deck.",
-    "4006": "You are a spectator, you should not be able to pick a card."
+    "disconnect": "S'ha perdut la connexió amb la sessió. Motiu: «{{reason}}». Es tornarà a connectar d'aquí a {{delay}} segons…",
+    "0": "Error: «{{message}}»",
+    "4001": "La baralla seleccionada no existeix.",
+    "4002": "Aquesta sessió no està en curs; no es pot fer aquesta acció.",
+    "4003": "No t'has unit a aquesta sessió; no pots fer aquesta acció.",
+    "4004": "Aquesta sessió no existeix.",
+    "4005": "La carta seleccionada no pertany a la baralla actual.",
+    "4006": "Els observadors no poden triar cartes. Canvia primer a participant."
   },
   "reconnect": {
-    "attempt": "Lost connection. Attempting reconnection... ({{attempt}}/{{total}})",
-    "error": "Could not reconnect. Reason: \"{{error}}\".",
-    "failed": "Could not reconnect after {{attempts}} attempts.",
-    "success": "Successfully reconnected after {{attempts}} attempts."
+    "attempt": "S'ha perdut la connexió. S'està intentant restablir-la… ({{attempt}}/{{total}})",
+    "error": "No s'ha pogut restablir la connexió. Motiu: «{{error}}».",
+    "failed": "No s'ha pogut restablir la connexió després de {{attempts}} intents.",
+    "success": "S'ha restablert la connexió després de {{attempts}} intents."
   }
 }

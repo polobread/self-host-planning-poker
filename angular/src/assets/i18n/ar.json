@@ -1,93 +1,94 @@
 {
   "translation-hints": {
-    "game": "In the project, it's \"game\" as in \"a game of chess\", not as in \"a party game\"."
+    "game": "تعني كلمة game في هذا المشروع جلسة تقدير تتضمن جولات تصويت."
   },
   "navbar": {
     "appTitle": "Self-Host Planning Poker",
-    "appIcon": "Application icon",
-    "homeLink": "Homepage",
+    "appIcon": "أيقونة التطبيق",
+    "homeLink": "الصفحة الرئيسية",
     "playerInfo": {
-      "spectator": "Spectator",
+      "spectator": "متفرج",
       "actions": {
-        "editPlayerName": "Edit your name"
+        "editPlayerName": "تعديل اسمك"
       },
       "cancel": "{{buttons.cancel}}"
     },
     "gameInfo": {
-      "editTitle": "Edit game",
+      "editTitle": "تعديل الجلسة",
       "cancel": "{{buttons.cancel}}"
     },
     "gameName": {
-      "copy-toast": "Game's link copied to clipboard"
+      "copy-toast": "تم نسخ رابط الجلسة إلى الحافظة"
     },
     "qrCodeModal": {
-      "title": "Scan to join"
+      "title": "امسح الرمز للانضمام"
     }
   },
   "gameForm": {
-    "name-label": "Game's name",
-    "name-placeholder": "Backlog Review Team Pizza",
-    "deck-label": "Game's deck",
-    "createButton-label": "Create new game",
+    "name-label": "اسم الجلسة",
+    "name-placeholder": "تخطيط الدورة — فريق التطوير",
+    "deck-label": "مجموعة البطاقات",
+    "createButton-label": "إنشاء جلسة جديدة",
     "updateButton-label": "{{buttons.update}}"
   },
   "deckNames": {
     "FIBONACCI": "Fibonacci",
-    "MODIFIED_FIBONACCI": "Modified Fibonacci",
-    "POWERS": "Powers of 2",
-    "TRUST_VOTE": "Trust Vote",
-    "T_SHIRTS": "T-Shirt Sizes"
+    "MODIFIED_FIBONACCI": "فيبوناتشي المعدلة",
+    "POWERS": "قوى العدد 2",
+    "TRUST_VOTE": "تصويت الثقة",
+    "T_SHIRTS": "مقاسات القمصان"
   },
   "ongoingGame": {
     "page-title": "Planning Poker {{gameName}}"
   },
   "setUsername": {
-    "page-title": "Please enter your name before joining the game"
+    "page-title": "أدخل اسمك قبل الانضمام إلى الجلسة"
   },
   "playerName-form": {
     "username-placeholder": "John",
-    "joinButton-label": "Join the game",
+    "joinButton-label": "الانضمام إلى الجلسة",
     "updateButton-label": "{{buttons.update}}"
   },
   "turnSummary": {
-    "average-label": "Average:",
-    "agreement-label": "Agreement:",
-    "votes-label": "{{votes}} Votes"
+    "average-label": "المتوسط:",
+    "agreement-label": "نسبة الاتفاق:",
+    "votes-label": "عدد الأصوات: {{votes}}"
   },
   "buttons": {
-    "edit": "Edit game info",
-    "save": "Save",
-    "cancel": "Cancel",
-    "update": "Update",
-    "close": "Close",
-    "reveal": "Reveal cards",
-    "newTurn": "New turn",
-    "link": "Copy link to join game",
-    "qrcode": "Display QR code to join game"
+    "edit": "تعديل معلومات الجلسة",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "update": "تحديث",
+    "close": "إغلاق",
+    "reveal": "كشف البطاقات",
+    "newTurn": "الجولة التالية",
+    "link": "نسخ رابط الانضمام",
+    "qrcode": "عرض رمز QR للانضمام"
   },
   "playerState": {
-    "spectator": "Spectator",
-    "player": "Player"
+    "spectator": "متفرج",
+    "player": "مشارك"
   },
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "License"
+    "license": "الترخيص",
+    "language": "اللغة"
   },
   "errors": {
-    "disconnect": "Disconnected from game. Reason: \"{{reason}}\". Will reconnect in {{delay}}s...",
-    "0": "Error: \"{{message}}\"",
-    "4001": "You have selected a deck that does not exist.",
-    "4002": "Somehow, you are trying to do an action on a game that is not ongoing.",
-    "4003": "Somehow, you are trying to do an action on a game you are not part of.",
-    "4004": "This game does not exist.",
-    "4005": "The card you have picked is not an acceptable value of the current deck.",
-    "4006": "You are a spectator, you should not be able to pick a card."
+    "disconnect": "انقطع الاتصال بالجلسة. السبب: «{{reason}}». ستتم إعادة الاتصال بعد {{delay}} ثانية…",
+    "0": "خطأ: «{{message}}»",
+    "4001": "مجموعة البطاقات المحددة غير موجودة.",
+    "4002": "هذه الجلسة غير جارية، ولا يمكن تنفيذ هذا الإجراء.",
+    "4003": "لم تنضم إلى هذه الجلسة، ولا يمكنك تنفيذ هذا الإجراء.",
+    "4004": "هذه الجلسة غير موجودة.",
+    "4005": "البطاقة المحددة ليست ضمن مجموعة البطاقات الحالية.",
+    "4006": "لا يمكن للمتفرجين اختيار بطاقة. انتقل إلى وضع المشارك أولاً."
   },
   "reconnect": {
-    "attempt": "Lost connection. Attempting reconnection... ({{attempt}}/{{total}})",
-    "error": "Could not reconnect. Reason: \"{{error}}\".",
-    "failed": "Could not reconnect after {{attempts}} attempts.",
-    "success": "Successfully reconnected after {{attempts}} attempts."
+    "attempt": "انقطع الاتصال. جارٍ محاولة إعادة الاتصال… ({{attempt}}/{{total}})",
+    "error": "تعذرت إعادة الاتصال. السبب: «{{error}}».",
+    "failed": "تعذرت إعادة الاتصال بعد {{attempts}} محاولة.",
+    "success": "تمت إعادة الاتصال بعد {{attempts}} محاولة."
   }
 }

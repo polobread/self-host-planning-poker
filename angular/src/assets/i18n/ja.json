@@ -1,93 +1,94 @@
 {
   "translation-hints": {
-    "game": "In the project, it's \"game\" as in \"a game of chess\", not as in \"a party game\"."
+    "game": "このプロジェクトの game は、見積もりと投票を行うルームを指します。"
   },
   "navbar": {
     "appTitle": "Self-Host Planning Poker",
-    "appIcon": "Application icon",
-    "homeLink": "Homepage",
+    "appIcon": "アプリのアイコン",
+    "homeLink": "ホーム",
     "playerInfo": {
-      "spectator": "Spectator",
+      "spectator": "観戦者",
       "actions": {
-        "editPlayerName": "Edit your name"
+        "editPlayerName": "名前を変更"
       },
       "cancel": "{{buttons.cancel}}"
     },
     "gameInfo": {
-      "editTitle": "Edit game",
+      "editTitle": "ルームを編集",
       "cancel": "{{buttons.cancel}}"
     },
     "gameName": {
-      "copy-toast": "Game's link copied to clipboard"
+      "copy-toast": "ルームのリンクをクリップボードにコピーしました"
     },
     "qrCodeModal": {
-      "title": "Scan to join"
+      "title": "スキャンして参加"
     }
   },
   "gameForm": {
-    "name-label": "Game's name",
-    "name-placeholder": "Backlog Review Team Pizza",
-    "deck-label": "Game's deck",
-    "createButton-label": "Create new game",
+    "name-label": "ルーム名",
+    "name-placeholder": "スプリント計画 — 開発チーム",
+    "deck-label": "カードセット",
+    "createButton-label": "新しいルームを作成",
     "updateButton-label": "{{buttons.update}}"
   },
   "deckNames": {
     "FIBONACCI": "Fibonacci",
-    "MODIFIED_FIBONACCI": "Modified Fibonacci",
-    "POWERS": "Powers of 2",
-    "TRUST_VOTE": "Trust Vote",
-    "T_SHIRTS": "T-Shirt Sizes"
+    "MODIFIED_FIBONACCI": "修正版フィボナッチ",
+    "POWERS": "2の累乗",
+    "TRUST_VOTE": "信頼度投票",
+    "T_SHIRTS": "Tシャツサイズ"
   },
   "ongoingGame": {
     "page-title": "Planning Poker {{gameName}}"
   },
   "setUsername": {
-    "page-title": "Please enter your name before joining the game"
+    "page-title": "参加する前に名前を入力してください"
   },
   "playerName-form": {
     "username-placeholder": "John",
-    "joinButton-label": "Join the game",
+    "joinButton-label": "ルームに参加",
     "updateButton-label": "{{buttons.update}}"
   },
   "turnSummary": {
-    "average-label": "Average:",
-    "agreement-label": "Agreement:",
-    "votes-label": "{{votes}} Votes"
+    "average-label": "平均：",
+    "agreement-label": "合意度：",
+    "votes-label": "{{votes}}票"
   },
   "buttons": {
-    "edit": "Edit game info",
-    "save": "Save",
-    "cancel": "Cancel",
-    "update": "Update",
-    "close": "Close",
-    "reveal": "Reveal cards",
-    "newTurn": "New turn",
-    "link": "Copy link to join game",
-    "qrcode": "Display QR code to join game"
+    "edit": "ルーム情報を編集",
+    "save": "保存",
+    "cancel": "キャンセル",
+    "update": "更新",
+    "close": "閉じる",
+    "reveal": "カードを公開",
+    "newTurn": "次のラウンド",
+    "link": "参加用リンクをコピー",
+    "qrcode": "参加用QRコードを表示"
   },
   "playerState": {
-    "spectator": "Spectator",
-    "player": "Player"
+    "spectator": "観戦者",
+    "player": "参加者"
   },
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "License"
+    "license": "ライセンス",
+    "language": "言語"
   },
   "errors": {
-    "disconnect": "Disconnected from game. Reason: \"{{reason}}\". Will reconnect in {{delay}}s...",
-    "0": "Error: \"{{message}}\"",
-    "4001": "You have selected a deck that does not exist.",
-    "4002": "Somehow, you are trying to do an action on a game that is not ongoing.",
-    "4003": "Somehow, you are trying to do an action on a game you are not part of.",
-    "4004": "This game does not exist.",
-    "4005": "The card you have picked is not an acceptable value of the current deck.",
-    "4006": "You are a spectator, you should not be able to pick a card."
+    "disconnect": "ルームとの接続が切れました。理由：「{{reason}}」。{{delay}}秒後に再接続します…",
+    "0": "エラー：「{{message}}」",
+    "4001": "選択したカードセットは存在しません。",
+    "4002": "このルームでは見積もりを行っていないため、この操作はできません。",
+    "4003": "このルームに参加していないため、この操作はできません。",
+    "4004": "このルームは存在しません。",
+    "4005": "選択したカードは現在のカードセットに含まれていません。",
+    "4006": "観戦者はカードを選べません。先に参加者に切り替えてください。"
   },
   "reconnect": {
-    "attempt": "Lost connection. Attempting reconnection... ({{attempt}}/{{total}})",
-    "error": "Could not reconnect. Reason: \"{{error}}\".",
-    "failed": "Could not reconnect after {{attempts}} attempts.",
-    "success": "Successfully reconnected after {{attempts}} attempts."
+    "attempt": "接続が切れました。再接続しています…（{{attempt}}/{{total}}）",
+    "error": "再接続できませんでした。理由：「{{error}}」。",
+    "failed": "{{attempts}}回試みましたが、再接続できませんでした。",
+    "success": "{{attempts}}回目の試行で再接続しました。"
   }
 }

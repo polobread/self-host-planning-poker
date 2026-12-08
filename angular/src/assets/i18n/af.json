@@ -1,93 +1,94 @@
 {
   "translation-hints": {
-    "game": "In the project, it's \"game\" as in \"a game of chess\", not as in \"a party game\"."
+    "game": "In hierdie projek beteken game 'n skattingsessie met stemrondes."
   },
   "navbar": {
     "appTitle": "Self-Host Planning Poker",
-    "appIcon": "Application icon",
-    "homeLink": "Homepage",
+    "appIcon": "Toepassingsikoon",
+    "homeLink": "Tuisblad",
     "playerInfo": {
-      "spectator": "Spectator",
+      "spectator": "Toeskouer",
       "actions": {
-        "editPlayerName": "Edit your name"
+        "editPlayerName": "Wysig jou naam"
       },
       "cancel": "{{buttons.cancel}}"
     },
     "gameInfo": {
-      "editTitle": "Edit game",
+      "editTitle": "Wysig die sessie",
       "cancel": "{{buttons.cancel}}"
     },
     "gameName": {
-      "copy-toast": "Game's link copied to clipboard"
+      "copy-toast": "Sessieskakel na die knipbord gekopieer"
     },
     "qrCodeModal": {
-      "title": "Scan to join"
+      "title": "Skandeer om aan te sluit"
     }
   },
   "gameForm": {
-    "name-label": "Game's name",
-    "name-placeholder": "Backlog Review Team Pizza",
-    "deck-label": "Game's deck",
-    "createButton-label": "Create new game",
+    "name-label": "Sessienaam",
+    "name-placeholder": "Naelloopbeplanning — Ontwikkelingspan",
+    "deck-label": "Kaartstel",
+    "createButton-label": "Skep 'n nuwe sessie",
     "updateButton-label": "{{buttons.update}}"
   },
   "deckNames": {
     "FIBONACCI": "Fibonacci",
-    "MODIFIED_FIBONACCI": "Modified Fibonacci",
-    "POWERS": "Powers of 2",
-    "TRUST_VOTE": "Trust Vote",
-    "T_SHIRTS": "T-Shirt Sizes"
+    "MODIFIED_FIBONACCI": "Gewysigde Fibonacci",
+    "POWERS": "Magte van 2",
+    "TRUST_VOTE": "Vertrouensstemming",
+    "T_SHIRTS": "T-hempgroottes"
   },
   "ongoingGame": {
     "page-title": "Planning Poker {{gameName}}"
   },
   "setUsername": {
-    "page-title": "Please enter your name before joining the game"
+    "page-title": "Voer jou naam in voordat jy by die sessie aansluit"
   },
   "playerName-form": {
     "username-placeholder": "John",
-    "joinButton-label": "Join the game",
+    "joinButton-label": "Sluit by die sessie aan",
     "updateButton-label": "{{buttons.update}}"
   },
   "turnSummary": {
-    "average-label": "Average:",
-    "agreement-label": "Agreement:",
-    "votes-label": "{{votes}} Votes"
+    "average-label": "Gemiddeld:",
+    "agreement-label": "Ooreenstemming:",
+    "votes-label": "{{votes}} stemme"
   },
   "buttons": {
-    "edit": "Edit game info",
-    "save": "Save",
-    "cancel": "Cancel",
-    "update": "Update",
-    "close": "Close",
-    "reveal": "Reveal cards",
-    "newTurn": "New turn",
-    "link": "Copy link to join game",
-    "qrcode": "Display QR code to join game"
+    "edit": "Wysig sessiebesonderhede",
+    "save": "Stoor",
+    "cancel": "Kanselleer",
+    "update": "Werk by",
+    "close": "Sluit",
+    "reveal": "Wys kaarte",
+    "newTurn": "Volgende ronde",
+    "link": "Kopieer die skakel om aan te sluit",
+    "qrcode": "Wys die QR-kode om aan te sluit"
   },
   "playerState": {
-    "spectator": "Spectator",
-    "player": "Player"
+    "spectator": "Toeskouer",
+    "player": "Deelnemer"
   },
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "License"
+    "license": "Lisensie",
+    "language": "Taal"
   },
   "errors": {
-    "disconnect": "Disconnected from game. Reason: \"{{reason}}\". Will reconnect in {{delay}}s...",
-    "0": "Error: \"{{message}}\"",
-    "4001": "You have selected a deck that does not exist.",
-    "4002": "Somehow, you are trying to do an action on a game that is not ongoing.",
-    "4003": "Somehow, you are trying to do an action on a game you are not part of.",
-    "4004": "This game does not exist.",
-    "4005": "The card you have picked is not an acceptable value of the current deck.",
-    "4006": "You are a spectator, you should not be able to pick a card."
+    "disconnect": "Verbinding met die sessie verbreek. Rede: \"{{reason}}\". Herverbind oor {{delay}} sekondes…",
+    "0": "Fout: \"{{message}}\"",
+    "4001": "Die gekose kaartstel bestaan nie.",
+    "4002": "Hierdie sessie is nie aan die gang nie; die handeling is nie beskikbaar nie.",
+    "4003": "Jy het nie by hierdie sessie aangesluit nie; die handeling is nie beskikbaar nie.",
+    "4004": "Hierdie sessie bestaan nie.",
+    "4005": "Die gekose kaart is nie deel van die huidige kaartstel nie.",
+    "4006": "Toeskouers kan nie kaarte kies nie. Skakel eers oor na deelnemer."
   },
   "reconnect": {
-    "attempt": "Lost connection. Attempting reconnection... ({{attempt}}/{{total}})",
-    "error": "Could not reconnect. Reason: \"{{error}}\".",
-    "failed": "Could not reconnect after {{attempts}} attempts.",
-    "success": "Successfully reconnected after {{attempts}} attempts."
+    "attempt": "Verbinding verloor. Probeer herverbind… ({{attempt}}/{{total}})",
+    "error": "Kon nie herverbind nie. Rede: \"{{error}}\".",
+    "failed": "Kon ná {{attempts}} pogings nie herverbind nie.",
+    "success": "Suksesvol herverbind ná {{attempts}} pogings."
   }
 }

@@ -21,7 +21,7 @@
       "copy-toast": "Link do gry skopiowany do schowka"
     },
     "qrCodeModal": {
-      "title": "Scan to join"
+      "title": "Zeskanuj, aby dołączyć"
     }
   },
   "gameForm": {
@@ -34,7 +34,7 @@
   "deckNames": {
     "FIBONACCI": "Fibonacci",
     "MODIFIED_FIBONACCI": "Zmodyfikowany Fibonacci",
-    "POWERS": "Moc 2",
+    "POWERS": "Potęgi liczby 2",
     "TRUST_VOTE": "Wotum zaufania",
     "T_SHIRTS": "Rozmiar koszulek"
   },
@@ -55,15 +55,15 @@
     "votes-label": "{{votes}} głosów"
   },
   "buttons": {
-    "edit": "Edit game info",
+    "edit": "Edytuj informacje o grze",
     "save": "Zapisz",
     "cancel": "Anuluj",
     "update": "Aktualizuj",
-    "close": "Close",
+    "close": "Zamknij",
     "reveal": "Pokaż karty",
     "newTurn": "Nowa tura",
-    "link": "Copy link to join game",
-    "qrcode": "Display QR code to join game"
+    "link": "Kopiuj link do gry",
+    "qrcode": "Pokaż kod QR do gry"
   },
   "playerState": {
     "spectator": "Obserwator",
@@ -72,13 +72,14 @@
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "Licencja"
+    "license": "Licencja",
+    "language": "Język"
   },
   "errors": {
-    "disconnect": "Rozłączono z grą. Powód: \"{{reason}}\". Ponowne połączenia za {{delay}}s...",
+    "disconnect": "Połączenie z grą zostało przerwane. Powód: „{{reason}}”. Ponowne połączenie za {{delay}} s…",
     "0": "Błąd: {{message}}",
     "4001": "Wybrałeś talię, która nie istnieje.",
-    "4002": "Próbujesz wykonać akcję w grze, w której nie uczestniczysz.",
+    "4002": "Ta gra nie jest w toku; nie można wykonać tej czynności.",
     "4003": "Próbujesz wykonać akcję w grze, w której nie uczestniczysz.",
     "4004": "Ta gra nie istnieje.",
     "4005": "Wybrana karta nie jest dopuszczalna w bieżącej talii.",
@@ -87,7 +88,7 @@
   "reconnect": {
     "attempt": "Utracono połączenie. Próba ponownego połączenia... ({{attempt}}/{{total}})",
     "error": "Nie można nawiązać ponownego połączenia. Powód: \"{{error}}\".",
-    "failed": "Nie można połączyć ponownie się po {{attempts}} próbach.",
+    "failed": "Nie można połączyć się ponownie po {{attempts}} próbach.",
     "success": "Pomyślnie połączono ponownie po {{attempts}} próbach."
   }
 }

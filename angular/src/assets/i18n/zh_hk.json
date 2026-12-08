@@ -1,0 +1,94 @@
+{
+  "translation-hints": {
+    "game": "本專案的 game 指用於估算的房間及當中的投票流程。"
+  },
+  "navbar": {
+    "appTitle": "Planning Poker",
+    "appIcon": "應用程式圖示",
+    "homeLink": "首頁",
+    "playerInfo": {
+      "spectator": "旁觀者",
+      "actions": {
+        "editPlayerName": "更改暱稱"
+      },
+      "cancel": "{{buttons.cancel}}"
+    },
+    "gameInfo": {
+      "editTitle": "編輯房間",
+      "cancel": "{{buttons.cancel}}"
+    },
+    "gameName": {
+      "copy-toast": "已複製房間連結至剪貼簿"
+    },
+    "qrCodeModal": {
+      "title": "掃描二維碼加入房間"
+    }
+  },
+  "gameForm": {
+    "name-label": "房間名稱",
+    "name-placeholder": "Sprint Planning — 開發團隊",
+    "deck-label": "估算牌組",
+    "createButton-label": "建立房間",
+    "updateButton-label": "{{buttons.update}}"
+  },
+  "deckNames": {
+    "FIBONACCI": "Fibonacci",
+    "MODIFIED_FIBONACCI": "修訂 Fibonacci",
+    "POWERS": "2 的冪",
+    "TRUST_VOTE": "信心評分（0～5）",
+    "T_SHIRTS": "T恤尺碼"
+  },
+  "ongoingGame": {
+    "page-title": "Planning Poker｜{{gameName}}"
+  },
+  "setUsername": {
+    "page-title": "加入房間前，請先輸入暱稱"
+  },
+  "playerName-form": {
+    "username-placeholder": "小明",
+    "joinButton-label": "加入房間",
+    "updateButton-label": "{{buttons.update}}"
+  },
+  "turnSummary": {
+    "average-label": "平均值：",
+    "agreement-label": "共識程度：",
+    "votes-label": "{{votes}} 票"
+  },
+  "buttons": {
+    "edit": "編輯房間資料",
+    "save": "儲存",
+    "cancel": "取消",
+    "update": "更新",
+    "close": "關閉",
+    "reveal": "開牌",
+    "newTurn": "下一輪",
+    "link": "複製房間連結",
+    "qrcode": "顯示房間二維碼"
+  },
+  "playerState": {
+    "spectator": "旁觀者",
+    "player": "參加者"
+  },
+  "footer": {
+    "github": "GitHub",
+    "dockerhub": "DockerHub",
+    "license": "授權條款",
+    "language": "語言"
+  },
+  "errors": {
+    "disconnect": "與房間的連接已中斷。原因：「{{reason}}」。將於 {{delay}} 秒後重新連接…",
+    "0": "發生錯誤：「{{message}}」",
+    "4001": "選擇的牌組不存在。",
+    "4002": "這個房間目前未進行估算，無法執行此操作。",
+    "4003": "你尚未加入這個房間，無法執行此操作。",
+    "4004": "這個房間不存在。",
+    "4005": "所選的牌不在目前牌組內。",
+    "4006": "旁觀者不能選牌，請先切換為參加者。"
+  },
+  "reconnect": {
+    "attempt": "連接已中斷，正在嘗試重新連接…（{{attempt}}／{{total}}）",
+    "error": "無法重新連接。原因：「{{error}}」。",
+    "failed": "嘗試 {{attempts}} 次後，仍未能重新連接。",
+    "success": "嘗試 {{attempts}} 次後，已重新連接。"
+  }
+}

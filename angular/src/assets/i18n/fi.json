@@ -1,93 +1,94 @@
 {
   "translation-hints": {
-    "game": "In the project, it's \"game\" as in \"a game of chess\", not as in \"a party game\"."
+    "game": "Tässä projektissa game tarkoittaa arviointi-istuntoa ja sen äänestyskierroksia."
   },
   "navbar": {
     "appTitle": "Self-Host Planning Poker",
-    "appIcon": "Application icon",
-    "homeLink": "Homepage",
+    "appIcon": "Sovelluksen kuvake",
+    "homeLink": "Etusivu",
     "playerInfo": {
-      "spectator": "Spectator",
+      "spectator": "Tarkkailija",
       "actions": {
-        "editPlayerName": "Edit your name"
+        "editPlayerName": "Muokkaa nimeäsi"
       },
       "cancel": "{{buttons.cancel}}"
     },
     "gameInfo": {
-      "editTitle": "Edit game",
+      "editTitle": "Muokkaa istuntoa",
       "cancel": "{{buttons.cancel}}"
     },
     "gameName": {
-      "copy-toast": "Game's link copied to clipboard"
+      "copy-toast": "Istunnon linkki kopioitiin leikepöydälle"
     },
     "qrCodeModal": {
-      "title": "Scan to join"
+      "title": "Liity skannaamalla koodi"
     }
   },
   "gameForm": {
-    "name-label": "Game's name",
-    "name-placeholder": "Backlog Review Team Pizza",
-    "deck-label": "Game's deck",
-    "createButton-label": "Create new game",
+    "name-label": "Istunnon nimi",
+    "name-placeholder": "Sprintin suunnittelu — Kehitystiimi",
+    "deck-label": "Korttipakka",
+    "createButton-label": "Luo uusi istunto",
     "updateButton-label": "{{buttons.update}}"
   },
   "deckNames": {
     "FIBONACCI": "Fibonacci",
-    "MODIFIED_FIBONACCI": "Modified Fibonacci",
-    "POWERS": "Powers of 2",
-    "TRUST_VOTE": "Trust Vote",
-    "T_SHIRTS": "T-Shirt Sizes"
+    "MODIFIED_FIBONACCI": "Muokattu Fibonacci",
+    "POWERS": "Kakkosen potenssit",
+    "TRUST_VOTE": "Luottamusäänestys",
+    "T_SHIRTS": "T-paitakoot"
   },
   "ongoingGame": {
     "page-title": "Planning Poker {{gameName}}"
   },
   "setUsername": {
-    "page-title": "Please enter your name before joining the game"
+    "page-title": "Anna nimesi ennen istuntoon liittymistä"
   },
   "playerName-form": {
     "username-placeholder": "John",
-    "joinButton-label": "Join the game",
+    "joinButton-label": "Liity istuntoon",
     "updateButton-label": "{{buttons.update}}"
   },
   "turnSummary": {
-    "average-label": "Average:",
-    "agreement-label": "Agreement:",
-    "votes-label": "{{votes}} Votes"
+    "average-label": "Keskiarvo:",
+    "agreement-label": "Yksimielisyys:",
+    "votes-label": "{{votes}} ääntä"
   },
   "buttons": {
-    "edit": "Edit game info",
-    "save": "Save",
-    "cancel": "Cancel",
-    "update": "Update",
-    "close": "Close",
-    "reveal": "Reveal cards",
-    "newTurn": "New turn",
-    "link": "Copy link to join game",
-    "qrcode": "Display QR code to join game"
+    "edit": "Muokkaa istunnon tietoja",
+    "save": "Tallenna",
+    "cancel": "Peruuta",
+    "update": "Päivitä",
+    "close": "Sulje",
+    "reveal": "Paljasta kortit",
+    "newTurn": "Seuraava kierros",
+    "link": "Kopioi liittymislinkki",
+    "qrcode": "Näytä liittymisen QR-koodi"
   },
   "playerState": {
-    "spectator": "Spectator",
-    "player": "Player"
+    "spectator": "Tarkkailija",
+    "player": "Osallistuja"
   },
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "License"
+    "license": "Lisenssi",
+    "language": "Kieli"
   },
   "errors": {
-    "disconnect": "Disconnected from game. Reason: \"{{reason}}\". Will reconnect in {{delay}}s...",
-    "0": "Error: \"{{message}}\"",
-    "4001": "You have selected a deck that does not exist.",
-    "4002": "Somehow, you are trying to do an action on a game that is not ongoing.",
-    "4003": "Somehow, you are trying to do an action on a game you are not part of.",
-    "4004": "This game does not exist.",
-    "4005": "The card you have picked is not an acceptable value of the current deck.",
-    "4006": "You are a spectator, you should not be able to pick a card."
+    "disconnect": "Yhteys istuntoon katkesi. Syy: ”{{reason}}”. Yhdistetään uudelleen {{delay}} sekunnin kuluttua…",
+    "0": "Virhe: ”{{message}}”",
+    "4001": "Valittua korttipakkaa ei ole olemassa.",
+    "4002": "Tämä istunto ei ole käynnissä, joten toimintoa ei voi suorittaa.",
+    "4003": "Et ole liittynyt tähän istuntoon, joten et voi suorittaa toimintoa.",
+    "4004": "Tätä istuntoa ei ole olemassa.",
+    "4005": "Valittu kortti ei kuulu nykyiseen korttipakkaan.",
+    "4006": "Tarkkailijat eivät voi valita kortteja. Vaihda ensin osallistujaksi."
   },
   "reconnect": {
-    "attempt": "Lost connection. Attempting reconnection... ({{attempt}}/{{total}})",
-    "error": "Could not reconnect. Reason: \"{{error}}\".",
-    "failed": "Could not reconnect after {{attempts}} attempts.",
-    "success": "Successfully reconnected after {{attempts}} attempts."
+    "attempt": "Yhteys katkesi. Yritetään yhdistää uudelleen… ({{attempt}}/{{total}})",
+    "error": "Yhteyden muodostaminen epäonnistui. Syy: ”{{error}}”.",
+    "failed": "Yhteyden muodostaminen epäonnistui {{attempts}} yrityksen jälkeen.",
+    "success": "Yhteys muodostettiin uudelleen {{attempts}} yrityksen jälkeen."
   }
 }

@@ -26,7 +26,7 @@
   },
   "gameForm": {
     "name-label": "Nom de la partie",
-    "name-placeholder": "Backlog Review Équipe Pizza",
+    "name-placeholder": "Planification du sprint — Équipe de développement",
     "deck-label": "Paquet de la partie",
     "createButton-label": "Créer une nouvelle partie",
     "updateButton-label": "{{buttons.update}}"
@@ -51,8 +51,8 @@
   },
   "turnSummary": {
     "average-label": "Moyenne :",
-    "agreement-label": "Entente :",
-    "votes-label": "{{votes}} Votes"
+    "agreement-label": "Consensus :",
+    "votes-label": "{{votes}} votes"
   },
   "buttons": {
     "edit": "Modifier les informations de la partie",
@@ -72,7 +72,8 @@
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "Licence"
+    "license": "Licence",
+    "language": "Langue"
   },
   "errors": {
     "disconnect": "Déconnecté de la partie. Raison : \"{{reason}}\". Reconnexion dans {{delay}}s...",
@@ -85,9 +86,9 @@
     "4006": "Vous êtes un spectateur, vous ne devriez pas pouvoir sélectionner une carte."
   },
   "reconnect": {
-    "attempt": "Connection perdue. Tentative de reconnection... ({{attempt}}/{{total}})",
-    "error": "Échec de la tentative de reconnection. Raison: \"{{error}}\".",
+    "attempt": "Connexion perdue. Tentative de reconnexion… ({{attempt}}/{{total}})",
+    "error": "Impossible de se reconnecter. Raison : « {{error}} ».",
     "failed": "Impossible de se reconnecter après {{attempts}} tentatives.",
-    "success": "Reconnection réussie après {{attempts}} tentatives."
+    "success": "Reconnexion réussie après {{attempts}} tentatives."
   }
 }

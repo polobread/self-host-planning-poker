@@ -1,93 +1,94 @@
 {
   "translation-hints": {
-    "game": "In the project, it's \"game\" as in \"a game of chess\", not as in \"a party game\"."
+    "game": "În acest proiect, game înseamnă o sesiune de estimare cu runde de vot."
   },
   "navbar": {
     "appTitle": "Self-Host Planning Poker",
-    "appIcon": "Application icon",
-    "homeLink": "Homepage",
+    "appIcon": "Pictograma aplicației",
+    "homeLink": "Pagina principală",
     "playerInfo": {
-      "spectator": "Spectator",
+      "spectator": "Observator",
       "actions": {
-        "editPlayerName": "Edit your name"
+        "editPlayerName": "Editează-ți numele"
       },
       "cancel": "{{buttons.cancel}}"
     },
     "gameInfo": {
-      "editTitle": "Edit game",
+      "editTitle": "Editează sesiunea",
       "cancel": "{{buttons.cancel}}"
     },
     "gameName": {
-      "copy-toast": "Game's link copied to clipboard"
+      "copy-toast": "Linkul sesiunii a fost copiat în clipboard"
     },
     "qrCodeModal": {
-      "title": "Scan to join"
+      "title": "Scanează pentru a te alătura"
     }
   },
   "gameForm": {
-    "name-label": "Game's name",
-    "name-placeholder": "Backlog Review Team Pizza",
-    "deck-label": "Game's deck",
-    "createButton-label": "Create new game",
+    "name-label": "Numele sesiunii",
+    "name-placeholder": "Planificarea sprintului — Echipa de dezvoltare",
+    "deck-label": "Pachet de cărți",
+    "createButton-label": "Creează o sesiune nouă",
     "updateButton-label": "{{buttons.update}}"
   },
   "deckNames": {
     "FIBONACCI": "Fibonacci",
-    "MODIFIED_FIBONACCI": "Modified Fibonacci",
-    "POWERS": "Powers of 2",
-    "TRUST_VOTE": "Trust Vote",
-    "T_SHIRTS": "T-Shirt Sizes"
+    "MODIFIED_FIBONACCI": "Fibonacci modificat",
+    "POWERS": "Puterile lui 2",
+    "TRUST_VOTE": "Vot de încredere",
+    "T_SHIRTS": "Mărimi de tricouri"
   },
   "ongoingGame": {
     "page-title": "Planning Poker {{gameName}}"
   },
   "setUsername": {
-    "page-title": "Please enter your name before joining the game"
+    "page-title": "Introdu-ți numele înainte de a te alătura sesiunii"
   },
   "playerName-form": {
     "username-placeholder": "John",
-    "joinButton-label": "Join the game",
+    "joinButton-label": "Alătură-te sesiunii",
     "updateButton-label": "{{buttons.update}}"
   },
   "turnSummary": {
-    "average-label": "Average:",
-    "agreement-label": "Agreement:",
-    "votes-label": "{{votes}} Votes"
+    "average-label": "Medie:",
+    "agreement-label": "Grad de acord:",
+    "votes-label": "{{votes}} voturi"
   },
   "buttons": {
-    "edit": "Edit game info",
-    "save": "Save",
-    "cancel": "Cancel",
-    "update": "Update",
-    "close": "Close",
-    "reveal": "Reveal cards",
-    "newTurn": "New turn",
-    "link": "Copy link to join game",
-    "qrcode": "Display QR code to join game"
+    "edit": "Editează informațiile sesiunii",
+    "save": "Salvează",
+    "cancel": "Anulează",
+    "update": "Actualizează",
+    "close": "Închide",
+    "reveal": "Dezvăluie cărțile",
+    "newTurn": "Runda următoare",
+    "link": "Copiază linkul de participare",
+    "qrcode": "Afișează codul QR pentru participare"
   },
   "playerState": {
-    "spectator": "Spectator",
-    "player": "Player"
+    "spectator": "Observator",
+    "player": "Participant"
   },
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "License"
+    "license": "Licență",
+    "language": "Limbă"
   },
   "errors": {
-    "disconnect": "Disconnected from game. Reason: \"{{reason}}\". Will reconnect in {{delay}}s...",
-    "0": "Error: \"{{message}}\"",
-    "4001": "You have selected a deck that does not exist.",
-    "4002": "Somehow, you are trying to do an action on a game that is not ongoing.",
-    "4003": "Somehow, you are trying to do an action on a game you are not part of.",
-    "4004": "This game does not exist.",
-    "4005": "The card you have picked is not an acceptable value of the current deck.",
-    "4006": "You are a spectator, you should not be able to pick a card."
+    "disconnect": "Conexiunea la sesiune a fost întreruptă. Motiv: „{{reason}}”. Reconectare în {{delay}} secunde…",
+    "0": "Eroare: „{{message}}”",
+    "4001": "Pachetul de cărți selectat nu există.",
+    "4002": "Această sesiune nu este în desfășurare; acțiunea nu poate fi efectuată.",
+    "4003": "Nu faci parte din această sesiune; acțiunea nu poate fi efectuată.",
+    "4004": "Această sesiune nu există.",
+    "4005": "Cartea selectată nu face parte din pachetul curent.",
+    "4006": "Observatorii nu pot alege cărți. Treci mai întâi la rolul de participant."
   },
   "reconnect": {
-    "attempt": "Lost connection. Attempting reconnection... ({{attempt}}/{{total}})",
-    "error": "Could not reconnect. Reason: \"{{error}}\".",
-    "failed": "Could not reconnect after {{attempts}} attempts.",
-    "success": "Successfully reconnected after {{attempts}} attempts."
+    "attempt": "Conexiune pierdută. Se încearcă reconectarea… ({{attempt}}/{{total}})",
+    "error": "Reconectarea nu a reușit. Motiv: „{{error}}”.",
+    "failed": "Reconectarea nu a reușit după {{attempts}} încercări.",
+    "success": "Conexiunea a fost restabilită după {{attempts}} încercări."
   }
 }

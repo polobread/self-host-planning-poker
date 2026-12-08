@@ -21,7 +21,7 @@ It features:
   * Spectator mode
   * Responsive layout
   * Vote summary
-  * Translations _(including English and Traditional Chinese for Taiwan. [Contributions welcome!](#im-a-user-and-want-to-contribute-translations))_
+  * Translations _(including English, Traditional Chinese for Taiwan and Simplified Chinese for China. [Contributions welcome!](#im-a-user-and-want-to-contribute-translations))_
  
 Player and spectator roles are saved per tab, so the same person can play in one
 tab and spectate in another without changing either tab's role after a reload.
@@ -109,9 +109,16 @@ checks from the development guide below. Issues are currently disabled in this f
 
 Edit the JSON files in [angular/src/assets/i18n](angular/src/assets/i18n/) and submit
 a pull request to this repository. Use [en.json](angular/src/assets/i18n/en.json)
-as the key reference and preserve interpolation placeholders such as `{{gameName}}`.
-The optional Crowdin workflow requires the maintainer's own project credentials;
-translation contributions can be made directly in Git.
+as the key reference and [zh.json](angular/src/assets/i18n/zh.json) for estimation terminology
+and context. Preserve interpolation placeholders such as `{{gameName}}`.
+Translations are maintained as static JSON files in Git. Codex can prepare
+translation updates for maintainer review; no external translation service or
+runtime translation API is required. Keep the existing Taiwan Traditional Chinese
+translation (`zh.json`) unchanged unless the maintainer explicitly requests an update.
+
+Run `npm run check:i18n` in `angular/` to check JSON syntax, source keys,
+interpolation placeholders and untranslated English strings, then run the front-end
+checks below. Rebuild and redeploy the Docker image to publish translation changes.
 
 ### 台灣繁體中文
 
@@ -119,6 +126,23 @@ translation contributions can be made directly in Git.
 數字使用 `zh-TW` locale。也可在首頁下方的「語言」選單選擇「繁體中文（台灣）」；
 選擇會儲存在目前瀏覽器，下次開啟時繼續使用。Planning Poker、Fibonacci、QR Code、GitHub 與 License 等術語保留英文。翻譯檔為
 [zh.json](angular/src/assets/i18n/zh.json)。
+
+中文翻譯依下表分開維護；[zh.json](angular/src/assets/i18n/zh.json) 保持既有台灣繁體中文，
+[zh_tw.json](angular/src/assets/i18n/zh_tw.json) 提供相同台灣用語的獨立地區入口。
+
+| 翻譯代碼 | 地區與文字 | 數字 locale |
+|---|---|---|
+| `zh` | 台灣繁體中文（預設、保留舊偏好） | `zh-TW` |
+| `zh_tw` | 台灣繁體中文 | `zh-TW` |
+| `zh_hk` | 香港繁體中文 | `zh-HK` |
+| `zh_mo` | 澳門繁體中文 | `zh-MO` |
+| `zh_cn` | 中國簡體中文 | `zh-CN` |
+| `zh_sg` | 新加坡簡體中文 | `zh-SG` |
+
+瀏覽器的 `zh-TW`、`zh-HK`、`zh-MO`、`zh-CN`、`zh-SG` 會選到對應地區，
+也可在語言選單自行選擇。單獨的 `zh` 或 `zh-Hant` 使用原本的台灣繁體中文，
+`zh-Hans` 使用中國簡體中文；若文字系統與地區衝突，以文字系統為準。
+既有的 `zh` 偏好仍代表台灣繁體中文，且儲存的語言選擇優先於瀏覽器語言。
 
 ## Development
 
