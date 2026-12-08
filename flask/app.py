@@ -5,7 +5,7 @@ import uuid
 
 from flask import Flask, request, session, render_template
 from flask_cors import CORS
-from flask_socketio import SocketIO, join_room, leave_room, emit
+from flask_socketio import SocketIO, join_room, emit
 from peewee import SqliteDatabase, OperationalError
 
 from permission_check import check_db_file_permissions
@@ -33,6 +33,24 @@ if database_proxy.is_closed():
 StoredGame.create_table()
 
 gm = GameManager()
+
+# A private document token replaces an overlapping connection on reconnect. Player
+# IDs remain server-generated and public; the token is never sent in game state.
+connections = {}
+client_connections = {}
+
+
+def leave_game(sid):
+    membership = connections.pop(sid, None)
+    if membership is None:
+        return
+    game_id, player_id, client_id = membership
+    if client_id and client_connections.get((game_id, client_id)) == sid:
+        client_connections.pop((game_id, client_id))
+    state = gm.leave_game(game_id, player_id)
+    socketio.server.leave_room(sid, game_id, namespace='/')
+    socketio.emit('state', state, to=game_id)
+
 
 app_root = os.getenv('APP_ROOT', '/')
 if not app_root.endswith('/'):
@@ -67,16 +85,36 @@ def serve_assets(path):
 
 @socketio.event
 def join(data):
-    player_id = str(uuid.uuid4())
-    session['player_id'] = player_id
     player_name = data['name']
     spectator = data['spectator']
     game_id = data['game']
+    client_id = data.get('clientId')
+    if client_id is not None:
+        client_id = str(uuid.UUID(client_id))
 
+    # Validate the destination before changing an existing membership.
+    game = gm.get(game_id)
+    membership = connections.get(request.sid)
+    if membership and membership[0] == game_id:
+        info = game.info()
+        info['playerId'] = membership[1]
+        return info
+    if membership:
+        leave_game(request.sid)
+
+    if client_id:
+        previous_sid = client_connections.get((game_id, client_id))
+        if previous_sid and previous_sid != request.sid:
+            socketio.server.disconnect(previous_sid, namespace='/')
+
+    player_id = str(uuid.uuid4())
+    info, state = gm.join_game(game_id, player_id, player_name, spectator)
+    connections[request.sid] = (game_id, player_id, client_id)
+    if client_id:
+        client_connections[(game_id, client_id)] = request.sid
+    session['player_id'] = player_id
     session['game_id'] = game_id
     join_room(game_id)
-
-    info, state = gm.join_game(game_id, player_id, player_name, spectator)
     emit('state', state, to=game_id, json=True)
 
     info['playerId'] = player_id
@@ -85,15 +123,9 @@ def join(data):
 
 @socketio.event
 def disconnect(reason):
-    player_id = session['player_id']
-    game_id = session['game_id']
-
-    state = gm.leave_game(game_id, player_id)
-    leave_room(game_id)
-    emit('state', state, to=game_id, json=True)
-
-    session['player_id'] = None
-    session['game_id'] = None
+    leave_game(request.sid)
+    session.pop('player_id', None)
+    session.pop('game_id', None)
 
 
 @socketio.event

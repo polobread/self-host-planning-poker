@@ -11,7 +11,9 @@ export class UserInformationService {
 
   constructor() {
     let name = this.loadFromLocalStorage('name');
-    let isSpectator = this.loadFromLocalStorage('isSpectator') === "true";
+    const isSpectator = (this.loadSpectatorFromSessionStorage()
+      ?? this.loadFromLocalStorage('isSpectator')) === 'true';
+    this.saveSpectatorToSessionStorage(isSpectator);
     this.nameSubject.next(name);
     this.isSpectatorSubject.next(isSpectator)
   }
@@ -23,6 +25,7 @@ export class UserInformationService {
 
   setSpectator(isSpectator: boolean): void {
     this.isSpectatorSubject.next(isSpectator);
+    this.saveSpectatorToSessionStorage(isSpectator);
     this.saveToLocalStorage('isSpectator', isSpectator);
   }
 
@@ -48,6 +51,23 @@ export class UserInformationService {
 
   getPlayerId(): string | undefined {
     return this.playerIdSubject.getValue();
+  }
+
+  private loadSpectatorFromSessionStorage(): string | null {
+    try {
+      return sessionStorage.getItem('isSpectator');
+    } catch {
+      return null;
+    }
+  }
+
+  private saveSpectatorToSessionStorage(isSpectator: boolean): void {
+    try {
+      // Existing tabs keep their role; localStorage remains the new-tab default.
+      sessionStorage.setItem('isSpectator', String(isSpectator));
+    } catch {
+      // Keep the existing preference behavior when session storage is blocked.
+    }
   }
 
   private loadFromLocalStorage(key: string): any {

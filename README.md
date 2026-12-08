@@ -23,6 +23,10 @@ It features:
   * Vote summary
   * Translations _(including English and Traditional Chinese for Taiwan. [Contributions welcome!](#im-a-user-and-want-to-contribute-translations))_
  
+Player and spectator roles are saved per tab, so the same person can play in one
+tab and spectate in another without changing either tab's role after a reload.
+The saved browser preference remains the default for a new tab.
+
 It does not have fancy features like issues management, Jira integration or timers.
 
 ## Screenshots
