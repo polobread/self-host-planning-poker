@@ -110,8 +110,14 @@ checks from the development guide below. Issues are currently disabled in this f
 Edit the JSON files in [angular/src/assets/i18n](angular/src/assets/i18n/) and submit
 a pull request to this repository. Use [en.json](angular/src/assets/i18n/en.json)
 as the key reference and preserve interpolation placeholders such as `{{gameName}}`.
-The optional Crowdin workflow requires the maintainer's own project credentials;
-translation contributions can be made directly in Git.
+Translations are maintained as static JSON files in Git. Codex can prepare
+translation updates for maintainer review; no external translation service or
+runtime translation API is required. Keep the existing Taiwan Traditional Chinese
+translation (`zh.json`) unchanged unless the maintainer explicitly requests an update.
+
+Check JSON syntax, source keys and interpolation placeholders when updating a
+translation, then run the front-end checks below. Rebuild and redeploy the Docker
+image to publish translation changes.
 
 ### 台灣繁體中文
 
