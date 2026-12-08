@@ -21,12 +21,12 @@
       "copy-toast": "Link zum Teilen des Spiels in die Zwischenablage kopiert"
     },
     "qrCodeModal": {
-      "title": "Scan to join"
+      "title": "Zum Beitreten scannen"
     }
   },
   "gameForm": {
     "name-label": "Name des Spiels",
-    "name-placeholder": "Backlog Review Team Pizza",
+    "name-placeholder": "Sprintplanung — Entwicklungsteam",
     "deck-label": "Spielstapel",
     "createButton-label": "Neues Spiel erstellen",
     "updateButton-label": "{{buttons.update}}"
@@ -51,19 +51,19 @@
   },
   "turnSummary": {
     "average-label": "Durchschnitt:",
-    "agreement-label": "Vereinbarung:",
+    "agreement-label": "Übereinstimmung:",
     "votes-label": "{{votes}} Stimmen"
   },
   "buttons": {
-    "edit": "Edit game info",
+    "edit": "Spielinformationen bearbeiten",
     "save": "Speichern",
     "cancel": "Abbrechen",
     "update": "Aktualisieren",
-    "close": "Close",
+    "close": "Schließen",
     "reveal": "Karten aufdecken",
-    "newTurn": "Neuer Zug",
-    "link": "Copy link to join game",
-    "qrcode": "Display QR code to join game"
+    "newTurn": "Nächste Runde",
+    "link": "Link zum Beitreten kopieren",
+    "qrcode": "QR-Code zum Beitreten anzeigen"
   },
   "playerState": {
     "spectator": "Zuschauer",
@@ -72,10 +72,11 @@
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "Lizenz"
+    "license": "Lizenz",
+    "language": "Sprache"
   },
   "errors": {
-    "disconnect": "Verbindung zum Spiel getrennt. Grund: \"{{reason}}\". Wird erneut in {{delay}}...",
+    "disconnect": "Verbindung zum Spiel getrennt. Grund: „{{reason}}“. Erneute Verbindung in {{delay}} Sekunden…",
     "0": "Fehler: {{message}}",
     "4001": "Du hast ein Deck ausgewählt, das nicht existiert.",
     "4002": "Irgendwie versuchst du eine Aktion auf ein Spiel zu machen, das nicht läuft.",

@@ -1,93 +1,94 @@
 {
   "translation-hints": {
-    "game": "In the project, it's \"game\" as in \"a game of chess\", not as in \"a party game\"."
+    "game": "I dette projekt betyder game en estimeringssession med afstemningsrunder."
   },
   "navbar": {
     "appTitle": "Self-Host Planning Poker",
-    "appIcon": "Application icon",
-    "homeLink": "Homepage",
+    "appIcon": "Programikon",
+    "homeLink": "Forside",
     "playerInfo": {
-      "spectator": "Spectator",
+      "spectator": "Tilskuer",
       "actions": {
-        "editPlayerName": "Edit your name"
+        "editPlayerName": "Rediger dit navn"
       },
       "cancel": "{{buttons.cancel}}"
     },
     "gameInfo": {
-      "editTitle": "Edit game",
+      "editTitle": "Rediger session",
       "cancel": "{{buttons.cancel}}"
     },
     "gameName": {
-      "copy-toast": "Game's link copied to clipboard"
+      "copy-toast": "Link til sessionen er kopieret til udklipsholderen"
     },
     "qrCodeModal": {
-      "title": "Scan to join"
+      "title": "Scan for at deltage"
     }
   },
   "gameForm": {
-    "name-label": "Game's name",
-    "name-placeholder": "Backlog Review Team Pizza",
-    "deck-label": "Game's deck",
-    "createButton-label": "Create new game",
+    "name-label": "Sessionens navn",
+    "name-placeholder": "Sprintplanlægning — Udviklingsteam",
+    "deck-label": "Kortsæt",
+    "createButton-label": "Opret ny session",
     "updateButton-label": "{{buttons.update}}"
   },
   "deckNames": {
     "FIBONACCI": "Fibonacci",
-    "MODIFIED_FIBONACCI": "Modified Fibonacci",
-    "POWERS": "Powers of 2",
-    "TRUST_VOTE": "Trust Vote",
-    "T_SHIRTS": "T-Shirt Sizes"
+    "MODIFIED_FIBONACCI": "Modificeret Fibonacci",
+    "POWERS": "Potenser af 2",
+    "TRUST_VOTE": "Tillidsafstemning",
+    "T_SHIRTS": "T-shirtstørrelser"
   },
   "ongoingGame": {
     "page-title": "Planning Poker {{gameName}}"
   },
   "setUsername": {
-    "page-title": "Please enter your name before joining the game"
+    "page-title": "Indtast dit navn, før du deltager i sessionen"
   },
   "playerName-form": {
     "username-placeholder": "John",
-    "joinButton-label": "Join the game",
+    "joinButton-label": "Deltag i sessionen",
     "updateButton-label": "{{buttons.update}}"
   },
   "turnSummary": {
-    "average-label": "Average:",
-    "agreement-label": "Agreement:",
-    "votes-label": "{{votes}} Votes"
+    "average-label": "Gennemsnit:",
+    "agreement-label": "Enighed:",
+    "votes-label": "{{votes}} stemmer"
   },
   "buttons": {
-    "edit": "Edit game info",
-    "save": "Save",
-    "cancel": "Cancel",
-    "update": "Update",
-    "close": "Close",
-    "reveal": "Reveal cards",
-    "newTurn": "New turn",
-    "link": "Copy link to join game",
-    "qrcode": "Display QR code to join game"
+    "edit": "Rediger sessionsoplysninger",
+    "save": "Gem",
+    "cancel": "Annuller",
+    "update": "Opdater",
+    "close": "Luk",
+    "reveal": "Vis kort",
+    "newTurn": "Næste runde",
+    "link": "Kopiér link for at deltage",
+    "qrcode": "Vis QR-kode for at deltage"
   },
   "playerState": {
-    "spectator": "Spectator",
-    "player": "Player"
+    "spectator": "Tilskuer",
+    "player": "Deltager"
   },
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "License"
+    "license": "Licens",
+    "language": "Sprog"
   },
   "errors": {
-    "disconnect": "Disconnected from game. Reason: \"{{reason}}\". Will reconnect in {{delay}}s...",
-    "0": "Error: \"{{message}}\"",
-    "4001": "You have selected a deck that does not exist.",
-    "4002": "Somehow, you are trying to do an action on a game that is not ongoing.",
-    "4003": "Somehow, you are trying to do an action on a game you are not part of.",
-    "4004": "This game does not exist.",
-    "4005": "The card you have picked is not an acceptable value of the current deck.",
-    "4006": "You are a spectator, you should not be able to pick a card."
+    "disconnect": "Forbindelsen til sessionen blev afbrudt. Årsag: \"{{reason}}\". Forbinder igen om {{delay}} sekunder…",
+    "0": "Fejl: \"{{message}}\"",
+    "4001": "Det valgte kortsæt findes ikke.",
+    "4002": "Denne session er ikke i gang; handlingen kan ikke udføres.",
+    "4003": "Du deltager ikke i denne session; handlingen kan ikke udføres.",
+    "4004": "Denne session findes ikke.",
+    "4005": "Det valgte kort er ikke en del af det aktuelle kortsæt.",
+    "4006": "Tilskuere kan ikke vælge kort. Skift først til deltager."
   },
   "reconnect": {
-    "attempt": "Lost connection. Attempting reconnection... ({{attempt}}/{{total}})",
-    "error": "Could not reconnect. Reason: \"{{error}}\".",
-    "failed": "Could not reconnect after {{attempts}} attempts.",
-    "success": "Successfully reconnected after {{attempts}} attempts."
+    "attempt": "Forbindelsen blev afbrudt. Forsøger at forbinde igen… ({{attempt}}/{{total}})",
+    "error": "Kunne ikke forbinde igen. Årsag: \"{{error}}\".",
+    "failed": "Kunne ikke forbinde igen efter {{attempts}} forsøg.",
+    "success": "Forbindelsen blev genoprettet efter {{attempts}} forsøg."
   }
 }

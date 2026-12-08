@@ -1,93 +1,94 @@
 {
   "translation-hints": {
-    "game": "In the project, it's \"game\" as in \"a game of chess\", not as in \"a party game\"."
+    "game": "이 프로젝트에서 game은 추정과 투표를 진행하는 세션을 뜻합니다."
   },
   "navbar": {
     "appTitle": "Self-Host Planning Poker",
-    "appIcon": "Application icon",
-    "homeLink": "Homepage",
+    "appIcon": "앱 아이콘",
+    "homeLink": "홈",
     "playerInfo": {
-      "spectator": "Spectator",
+      "spectator": "관전자",
       "actions": {
-        "editPlayerName": "Edit your name"
+        "editPlayerName": "이름 수정"
       },
       "cancel": "{{buttons.cancel}}"
     },
     "gameInfo": {
-      "editTitle": "Edit game",
+      "editTitle": "세션 수정",
       "cancel": "{{buttons.cancel}}"
     },
     "gameName": {
-      "copy-toast": "Game's link copied to clipboard"
+      "copy-toast": "세션 링크를 클립보드에 복사했습니다"
     },
     "qrCodeModal": {
-      "title": "Scan to join"
+      "title": "스캔하여 참여"
     }
   },
   "gameForm": {
-    "name-label": "Game's name",
-    "name-placeholder": "Backlog Review Team Pizza",
-    "deck-label": "Game's deck",
-    "createButton-label": "Create new game",
+    "name-label": "세션 이름",
+    "name-placeholder": "스프린트 계획 — 개발팀",
+    "deck-label": "카드 세트",
+    "createButton-label": "새 세션 만들기",
     "updateButton-label": "{{buttons.update}}"
   },
   "deckNames": {
     "FIBONACCI": "Fibonacci",
-    "MODIFIED_FIBONACCI": "Modified Fibonacci",
-    "POWERS": "Powers of 2",
-    "TRUST_VOTE": "Trust Vote",
-    "T_SHIRTS": "T-Shirt Sizes"
+    "MODIFIED_FIBONACCI": "수정 피보나치",
+    "POWERS": "2의 거듭제곱",
+    "TRUST_VOTE": "신뢰도 투표",
+    "T_SHIRTS": "티셔츠 크기"
   },
   "ongoingGame": {
     "page-title": "Planning Poker {{gameName}}"
   },
   "setUsername": {
-    "page-title": "Please enter your name before joining the game"
+    "page-title": "세션에 참여하기 전에 이름을 입력하세요"
   },
   "playerName-form": {
     "username-placeholder": "John",
-    "joinButton-label": "Join the game",
+    "joinButton-label": "세션 참여",
     "updateButton-label": "{{buttons.update}}"
   },
   "turnSummary": {
-    "average-label": "Average:",
-    "agreement-label": "Agreement:",
-    "votes-label": "{{votes}} Votes"
+    "average-label": "평균:",
+    "agreement-label": "합의 수준:",
+    "votes-label": "{{votes}}표"
   },
   "buttons": {
-    "edit": "Edit game info",
-    "save": "Save",
-    "cancel": "Cancel",
-    "update": "Update",
-    "close": "Close",
-    "reveal": "Reveal cards",
-    "newTurn": "New turn",
-    "link": "Copy link to join game",
-    "qrcode": "Display QR code to join game"
+    "edit": "세션 정보 수정",
+    "save": "저장",
+    "cancel": "취소",
+    "update": "업데이트",
+    "close": "닫기",
+    "reveal": "카드 공개",
+    "newTurn": "다음 라운드",
+    "link": "참여 링크 복사",
+    "qrcode": "참여용 QR 코드 표시"
   },
   "playerState": {
-    "spectator": "Spectator",
-    "player": "Player"
+    "spectator": "관전자",
+    "player": "참여자"
   },
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "License"
+    "license": "라이선스",
+    "language": "언어"
   },
   "errors": {
-    "disconnect": "Disconnected from game. Reason: \"{{reason}}\". Will reconnect in {{delay}}s...",
-    "0": "Error: \"{{message}}\"",
-    "4001": "You have selected a deck that does not exist.",
-    "4002": "Somehow, you are trying to do an action on a game that is not ongoing.",
-    "4003": "Somehow, you are trying to do an action on a game you are not part of.",
-    "4004": "This game does not exist.",
-    "4005": "The card you have picked is not an acceptable value of the current deck.",
-    "4006": "You are a spectator, you should not be able to pick a card."
+    "disconnect": "세션 연결이 끊어졌습니다. 사유: \"{{reason}}\". {{delay}}초 후 다시 연결합니다…",
+    "0": "오류: \"{{message}}\"",
+    "4001": "선택한 카드 세트가 존재하지 않습니다.",
+    "4002": "이 세션은 진행 중이 아니므로 이 작업을 수행할 수 없습니다.",
+    "4003": "이 세션에 참여하지 않았으므로 이 작업을 수행할 수 없습니다.",
+    "4004": "이 세션이 존재하지 않습니다.",
+    "4005": "선택한 카드는 현재 카드 세트에 포함되어 있지 않습니다.",
+    "4006": "관전자는 카드를 선택할 수 없습니다. 먼저 참여자로 전환하세요."
   },
   "reconnect": {
-    "attempt": "Lost connection. Attempting reconnection... ({{attempt}}/{{total}})",
-    "error": "Could not reconnect. Reason: \"{{error}}\".",
-    "failed": "Could not reconnect after {{attempts}} attempts.",
-    "success": "Successfully reconnected after {{attempts}} attempts."
+    "attempt": "연결이 끊어졌습니다. 다시 연결하는 중… ({{attempt}}/{{total}})",
+    "error": "다시 연결할 수 없습니다. 사유: \"{{error}}\".",
+    "failed": "{{attempts}}회 시도했지만 다시 연결하지 못했습니다.",
+    "success": "{{attempts}}회 시도 후 다시 연결되었습니다."
   }
 }

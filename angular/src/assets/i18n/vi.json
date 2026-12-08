@@ -1,93 +1,94 @@
 {
   "translation-hints": {
-    "game": "In the project, it's \"game\" as in \"a game of chess\", not as in \"a party game\"."
+    "game": "Trong dự án này, game là một phiên ước lượng có các vòng bỏ phiếu."
   },
   "navbar": {
     "appTitle": "Self-Host Planning Poker",
-    "appIcon": "Application icon",
-    "homeLink": "Homepage",
+    "appIcon": "Biểu tượng ứng dụng",
+    "homeLink": "Trang chủ",
     "playerInfo": {
-      "spectator": "Spectator",
+      "spectator": "Người quan sát",
       "actions": {
-        "editPlayerName": "Edit your name"
+        "editPlayerName": "Sửa tên của bạn"
       },
       "cancel": "{{buttons.cancel}}"
     },
     "gameInfo": {
-      "editTitle": "Edit game",
+      "editTitle": "Sửa phiên",
       "cancel": "{{buttons.cancel}}"
     },
     "gameName": {
-      "copy-toast": "Game's link copied to clipboard"
+      "copy-toast": "Đã sao chép liên kết phiên vào bộ nhớ tạm"
     },
     "qrCodeModal": {
-      "title": "Scan to join"
+      "title": "Quét mã để tham gia"
     }
   },
   "gameForm": {
-    "name-label": "Game's name",
-    "name-placeholder": "Backlog Review Team Pizza",
-    "deck-label": "Game's deck",
-    "createButton-label": "Create new game",
+    "name-label": "Tên phiên",
+    "name-placeholder": "Lập kế hoạch sprint — Nhóm phát triển",
+    "deck-label": "Bộ thẻ",
+    "createButton-label": "Tạo phiên mới",
     "updateButton-label": "{{buttons.update}}"
   },
   "deckNames": {
     "FIBONACCI": "Fibonacci",
-    "MODIFIED_FIBONACCI": "Modified Fibonacci",
-    "POWERS": "Powers of 2",
-    "TRUST_VOTE": "Trust Vote",
-    "T_SHIRTS": "T-Shirt Sizes"
+    "MODIFIED_FIBONACCI": "Fibonacci điều chỉnh",
+    "POWERS": "Lũy thừa của 2",
+    "TRUST_VOTE": "Bỏ phiếu tín nhiệm",
+    "T_SHIRTS": "Kích cỡ áo thun"
   },
   "ongoingGame": {
     "page-title": "Planning Poker {{gameName}}"
   },
   "setUsername": {
-    "page-title": "Please enter your name before joining the game"
+    "page-title": "Nhập tên trước khi tham gia phiên"
   },
   "playerName-form": {
     "username-placeholder": "John",
-    "joinButton-label": "Join the game",
+    "joinButton-label": "Tham gia phiên",
     "updateButton-label": "{{buttons.update}}"
   },
   "turnSummary": {
-    "average-label": "Average:",
-    "agreement-label": "Agreement:",
-    "votes-label": "{{votes}} Votes"
+    "average-label": "Trung bình:",
+    "agreement-label": "Mức độ đồng thuận:",
+    "votes-label": "{{votes}} phiếu"
   },
   "buttons": {
-    "edit": "Edit game info",
-    "save": "Save",
-    "cancel": "Cancel",
-    "update": "Update",
-    "close": "Close",
-    "reveal": "Reveal cards",
-    "newTurn": "New turn",
-    "link": "Copy link to join game",
-    "qrcode": "Display QR code to join game"
+    "edit": "Sửa thông tin phiên",
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "update": "Cập nhật",
+    "close": "Đóng",
+    "reveal": "Lật thẻ",
+    "newTurn": "Vòng tiếp theo",
+    "link": "Sao chép liên kết tham gia",
+    "qrcode": "Hiển thị mã QR để tham gia"
   },
   "playerState": {
-    "spectator": "Spectator",
-    "player": "Player"
+    "spectator": "Người quan sát",
+    "player": "Người tham gia"
   },
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "License"
+    "license": "Giấy phép",
+    "language": "Ngôn ngữ"
   },
   "errors": {
-    "disconnect": "Disconnected from game. Reason: \"{{reason}}\". Will reconnect in {{delay}}s...",
-    "0": "Error: \"{{message}}\"",
-    "4001": "You have selected a deck that does not exist.",
-    "4002": "Somehow, you are trying to do an action on a game that is not ongoing.",
-    "4003": "Somehow, you are trying to do an action on a game you are not part of.",
-    "4004": "This game does not exist.",
-    "4005": "The card you have picked is not an acceptable value of the current deck.",
-    "4006": "You are a spectator, you should not be able to pick a card."
+    "disconnect": "Đã ngắt kết nối với phiên. Lý do: \"{{reason}}\". Sẽ kết nối lại sau {{delay}} giây…",
+    "0": "Lỗi: \"{{message}}\"",
+    "4001": "Bộ thẻ đã chọn không tồn tại.",
+    "4002": "Phiên này chưa diễn ra; không thể thực hiện thao tác.",
+    "4003": "Bạn chưa tham gia phiên này; không thể thực hiện thao tác.",
+    "4004": "Phiên này không tồn tại.",
+    "4005": "Thẻ đã chọn không nằm trong bộ thẻ hiện tại.",
+    "4006": "Người quan sát không thể chọn thẻ. Hãy chuyển sang người tham gia trước."
   },
   "reconnect": {
-    "attempt": "Lost connection. Attempting reconnection... ({{attempt}}/{{total}})",
-    "error": "Could not reconnect. Reason: \"{{error}}\".",
-    "failed": "Could not reconnect after {{attempts}} attempts.",
-    "success": "Successfully reconnected after {{attempts}} attempts."
+    "attempt": "Mất kết nối. Đang thử kết nối lại… ({{attempt}}/{{total}})",
+    "error": "Không thể kết nối lại. Lý do: \"{{error}}\".",
+    "failed": "Không thể kết nối lại sau {{attempts}} lần thử.",
+    "success": "Đã kết nối lại sau {{attempts}} lần thử."
   }
 }

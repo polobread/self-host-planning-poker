@@ -10,7 +10,8 @@
     "lint": "ng lint",
     "bundle:report": "ng build -c production --stats-json",
     "typecheck": "tsc --noEmit -p tsconfig.app.json",
-    "test:ci": "ng test --watch=false"
+    "test:ci": "ng test --watch=false",
+    "check:i18n": "node tools/check-translations.mjs"
   },
   "private": true,
   "dependencies": {

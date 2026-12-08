@@ -1,0 +1,94 @@
+{
+  "translation-hints": {
+    "game": "本项目中的 game 指一个估点房间及其中的投票流程。"
+  },
+  "navbar": {
+    "appTitle": "Planning Poker",
+    "appIcon": "应用图标",
+    "homeLink": "首页",
+    "playerInfo": {
+      "spectator": "旁观者",
+      "actions": {
+        "editPlayerName": "修改昵称"
+      },
+      "cancel": "{{buttons.cancel}}"
+    },
+    "gameInfo": {
+      "editTitle": "编辑房间",
+      "cancel": "{{buttons.cancel}}"
+    },
+    "gameName": {
+      "copy-toast": "已复制房间链接"
+    },
+    "qrCodeModal": {
+      "title": "扫描二维码加入房间"
+    }
+  },
+  "gameForm": {
+    "name-label": "房间名称",
+    "name-placeholder": "Sprint 计划 — 开发团队",
+    "deck-label": "估点牌组",
+    "createButton-label": "创建房间",
+    "updateButton-label": "{{buttons.update}}"
+  },
+  "deckNames": {
+    "FIBONACCI": "Fibonacci",
+    "MODIFIED_FIBONACCI": "改良 Fibonacci",
+    "POWERS": "2 的幂",
+    "TRUST_VOTE": "信心投票（0～5）",
+    "T_SHIRTS": "T 恤尺码"
+  },
+  "ongoingGame": {
+    "page-title": "Planning Poker｜{{gameName}}"
+  },
+  "setUsername": {
+    "page-title": "加入房间前，请先输入昵称"
+  },
+  "playerName-form": {
+    "username-placeholder": "小明",
+    "joinButton-label": "加入房间",
+    "updateButton-label": "{{buttons.update}}"
+  },
+  "turnSummary": {
+    "average-label": "平均值：",
+    "agreement-label": "共识程度：",
+    "votes-label": "{{votes}} 票"
+  },
+  "buttons": {
+    "edit": "编辑房间信息",
+    "save": "保存",
+    "cancel": "取消",
+    "update": "更新",
+    "close": "关闭",
+    "reveal": "翻牌",
+    "newTurn": "下一轮",
+    "link": "复制房间链接",
+    "qrcode": "显示房间二维码"
+  },
+  "playerState": {
+    "spectator": "旁观者",
+    "player": "参与者"
+  },
+  "footer": {
+    "github": "GitHub",
+    "dockerhub": "DockerHub",
+    "license": "许可证",
+    "language": "语言"
+  },
+  "errors": {
+    "disconnect": "与房间的连接已断开。原因：“{{reason}}”。将在 {{delay}} 秒后重新连接…",
+    "0": "发生错误：“{{message}}”",
+    "4001": "选择的牌组不存在。",
+    "4002": "这个房间目前未进行估点，无法执行此操作。",
+    "4003": "你尚未加入这个房间，无法执行此操作。",
+    "4004": "这个房间不存在。",
+    "4005": "选择的卡牌不在当前牌组中。",
+    "4006": "旁观者无法选牌，请先切换为参与者。"
+  },
+  "reconnect": {
+    "attempt": "连接已断开，正在尝试重新连接…（{{attempt}}／{{total}}）",
+    "error": "无法重新连接。原因：“{{error}}”。",
+    "failed": "尝试 {{attempts}} 次后，仍无法重新连接。",
+    "success": "尝试 {{attempts}} 次后，已重新连接。"
+  }
+}

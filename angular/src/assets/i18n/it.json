@@ -5,7 +5,7 @@
   "navbar": {
     "appTitle": "Self-Host Planning Poker",
     "appIcon": "Icona applicazione",
-    "homeLink": "Homepage",
+    "homeLink": "Pagina iniziale",
     "playerInfo": {
       "spectator": "Spettatore",
       "actions": {
@@ -21,12 +21,12 @@
       "copy-toast": "Link della partita copiato"
     },
     "qrCodeModal": {
-      "title": "Scan to join"
+      "title": "Scansiona per partecipare"
     }
   },
   "gameForm": {
     "name-label": "Nome della partita",
-    "name-placeholder": "Backlog Review Team Pizza",
+    "name-placeholder": "Pianificazione dello sprint — Gruppo di sviluppo",
     "deck-label": "Mazzo della partita",
     "createButton-label": "Crea nuova partita",
     "updateButton-label": "{{buttons.update}}"
@@ -34,8 +34,8 @@
   "deckNames": {
     "FIBONACCI": "Fibonacci",
     "MODIFIED_FIBONACCI": "Fibonacci modificato",
-    "POWERS": "Poteri di 2",
-    "TRUST_VOTE": "Trust Vote",
+    "POWERS": "Potenze di 2",
+    "TRUST_VOTE": "Voto di fiducia",
     "T_SHIRTS": "Taglia della maglietta"
   },
   "ongoingGame": {
@@ -55,15 +55,15 @@
     "votes-label": "{{votes}} Voti"
   },
   "buttons": {
-    "edit": "Edit game info",
+    "edit": "Modifica le informazioni della partita",
     "save": "Salva",
     "cancel": "Annulla",
     "update": "Aggiorna",
-    "close": "Close",
+    "close": "Chiudi",
     "reveal": "Rivela carte",
     "newTurn": "Nuovo turno",
-    "link": "Copy link to join game",
-    "qrcode": "Display QR code to join game"
+    "link": "Copia il link per partecipare",
+    "qrcode": "Mostra il codice QR per partecipare"
   },
   "playerState": {
     "spectator": "Spettatore",
@@ -72,10 +72,11 @@
   "footer": {
     "github": "GitHub",
     "dockerhub": "DockerHub",
-    "license": "Licenza"
+    "license": "Licenza",
+    "language": "Lingua"
   },
   "errors": {
-    "disconnect": "Disconnesso dalla partita. Motivo: \"{{reason}}\". Riconnesione tra {{delay}}s...",
+    "disconnect": "Connessione alla partita interrotta. Motivo: «{{reason}}». Riconnessione tra {{delay}} secondi…",
     "0": "Errore: \"{{message}}\"",
     "4001": "Hai selezionato un mazzo inesistente.",
     "4002": "In qualche modo, stai provando a eseguire un'azione su una partita che non è in corso.",

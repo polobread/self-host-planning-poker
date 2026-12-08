@@ -21,7 +21,7 @@ It features:
   * Spectator mode
   * Responsive layout
   * Vote summary
-  * Translations _(including English and Traditional Chinese for Taiwan. [Contributions welcome!](#im-a-user-and-want-to-contribute-translations))_
+  * Translations _(including English, Traditional Chinese for Taiwan and Simplified Chinese for China. [Contributions welcome!](#im-a-user-and-want-to-contribute-translations))_
  
 Player and spectator roles are saved per tab, so the same person can play in one
 tab and spectate in another without changing either tab's role after a reload.
@@ -109,15 +109,16 @@ checks from the development guide below. Issues are currently disabled in this f
 
 Edit the JSON files in [angular/src/assets/i18n](angular/src/assets/i18n/) and submit
 a pull request to this repository. Use [en.json](angular/src/assets/i18n/en.json)
-as the key reference and preserve interpolation placeholders such as `{{gameName}}`.
+as the key reference and [zh.json](angular/src/assets/i18n/zh.json) for estimation terminology
+and context. Preserve interpolation placeholders such as `{{gameName}}`.
 Translations are maintained as static JSON files in Git. Codex can prepare
 translation updates for maintainer review; no external translation service or
 runtime translation API is required. Keep the existing Taiwan Traditional Chinese
 translation (`zh.json`) unchanged unless the maintainer explicitly requests an update.
 
-Check JSON syntax, source keys and interpolation placeholders when updating a
-translation, then run the front-end checks below. Rebuild and redeploy the Docker
-image to publish translation changes.
+Run `npm run check:i18n` in `angular/` to check JSON syntax, source keys,
+interpolation placeholders and untranslated English strings, then run the front-end
+checks below. Rebuild and redeploy the Docker image to publish translation changes.
 
 ### 台灣繁體中文
 
@@ -125,6 +126,10 @@ image to publish translation changes.
 數字使用 `zh-TW` locale。也可在首頁下方的「語言」選單選擇「繁體中文（台灣）」；
 選擇會儲存在目前瀏覽器，下次開啟時繼續使用。Planning Poker、Fibonacci、QR Code、GitHub 與 License 等術語保留英文。翻譯檔為
 [zh.json](angular/src/assets/i18n/zh.json)。
+
+中國簡體中文使用獨立的 [zh_cn.json](angular/src/assets/i18n/zh_cn.json)，
+瀏覽器語言為 `zh-CN`、`zh-SG` 或含 `Hans` 時自動選用，也可在語言選單切換。
+`zh`、`zh-TW`、`zh-HK`、`zh-MO` 或含 `Hant` 時使用台灣繁體中文；既有的 `zh` 偏好仍代表繁體中文。
 
 ## Development
 
