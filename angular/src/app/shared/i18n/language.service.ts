@@ -5,8 +5,12 @@ import { TranslocoLocaleService } from '@jsverse/transloco-locale';
 
 const storageKey = 'planning-poker.language';
 const chineseLanguages: Record<string, { label: string; locale: string; htmlLang: string }> = {
-  zh: { label: '繁體中文（台灣）', locale: 'zh-TW', htmlLang: 'zh-Hant-TW' },
-  zh_cn: { label: '简体中文（中国）', locale: 'zh-CN', htmlLang: 'zh-Hans-CN' }
+  zh: { label: '繁體中文（台灣，預設）', locale: 'zh-TW', htmlLang: 'zh-Hant-TW' },
+  zh_tw: { label: '繁體中文（台灣）', locale: 'zh-TW', htmlLang: 'zh-Hant-TW' },
+  zh_hk: { label: '繁體中文（香港）', locale: 'zh-HK', htmlLang: 'zh-Hant-HK' },
+  zh_mo: { label: '繁體中文（澳門）', locale: 'zh-MO', htmlLang: 'zh-Hant-MO' },
+  zh_cn: { label: '简体中文（中国）', locale: 'zh-CN', htmlLang: 'zh-Hans-CN' },
+  zh_sg: { label: '简体中文（新加坡）', locale: 'zh-SG', htmlLang: 'zh-Hans-SG' }
 };
 
 @Injectable({ providedIn: 'root' })
@@ -62,9 +66,15 @@ export class LanguageService {
   private resolveLanguage(language: string): string | undefined {
     const parts = language.toLowerCase().replace(/_/g, '-').split('-');
     if (parts[0] === 'zh') {
-      const simplified = parts.includes('hans') ||
-        (!parts.includes('hant') && (parts.includes('cn') || parts.includes('sg')));
-      const selected = simplified ? 'zh_cn' : 'zh';
+      const region = parts.find(part => ['tw', 'hk', 'mo', 'cn', 'sg'].includes(part));
+      const simplifiedRegion = region === 'cn' || region === 'sg';
+      let selected = region ? `zh_${region}` : 'zh';
+      // An explicit script takes priority when it conflicts with the region.
+      if (parts.includes('hans') && !simplifiedRegion) {
+        selected = 'zh_cn';
+      } else if (parts.includes('hant') && simplifiedRegion) {
+        selected = 'zh';
+      }
       return this.isAvailable(selected) ? selected : undefined;
     }
     return this.isAvailable(parts[0]) ? parts[0] : undefined;

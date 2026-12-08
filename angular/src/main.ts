@@ -65,7 +65,11 @@ bootstrapApplication(AppComponent, {
           en: 'en-US',
           fr: 'fr-FR',
           zh: 'zh-TW',
-          zh_cn: 'zh-CN'
+          zh_tw: 'zh-TW',
+          zh_hk: 'zh-HK',
+          zh_mo: 'zh-MO',
+          zh_cn: 'zh-CN',
+          zh_sg: 'zh-SG'
         }
       }),
       provideRouter(routes),
@@ -73,7 +77,7 @@ bootstrapApplication(AppComponent, {
       provideTransloco({
         config: translocoConfig({
           availableLangs: ['af', 'ar', 'ca', 'cs', 'da', 'de', 'el', 'en', 'es', 'fi', 'fr', 'he', 'hu', 'it', 'ja', 'ko',
-            'nl', 'no', 'pl', 'pt', 'ro', 'ru', 'sr', 'sv', 'tr', 'uk', 'vi', 'zh', 'zh_cn'],
+            'nl', 'no', 'pl', 'pt', 'ro', 'ru', 'sr', 'sv', 'tr', 'uk', 'vi', 'zh', 'zh_tw', 'zh_hk', 'zh_mo', 'zh_cn', 'zh_sg'],
           defaultLang: 'en',
           fallbackLang: 'en',
           reRenderOnLangChange: true,

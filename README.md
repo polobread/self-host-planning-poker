@@ -127,9 +127,22 @@ checks below. Rebuild and redeploy the Docker image to publish translation chang
 選擇會儲存在目前瀏覽器，下次開啟時繼續使用。Planning Poker、Fibonacci、QR Code、GitHub 與 License 等術語保留英文。翻譯檔為
 [zh.json](angular/src/assets/i18n/zh.json)。
 
-中國簡體中文使用獨立的 [zh_cn.json](angular/src/assets/i18n/zh_cn.json)，
-瀏覽器語言為 `zh-CN`、`zh-SG` 或含 `Hans` 時自動選用，也可在語言選單切換。
-`zh`、`zh-TW`、`zh-HK`、`zh-MO` 或含 `Hant` 時使用台灣繁體中文；既有的 `zh` 偏好仍代表繁體中文。
+中文翻譯依下表分開維護；[zh.json](angular/src/assets/i18n/zh.json) 保持既有台灣繁體中文，
+[zh_tw.json](angular/src/assets/i18n/zh_tw.json) 提供相同台灣用語的獨立地區入口。
+
+| 翻譯代碼 | 地區與文字 | 數字 locale |
+|---|---|---|
+| `zh` | 台灣繁體中文（預設、保留舊偏好） | `zh-TW` |
+| `zh_tw` | 台灣繁體中文 | `zh-TW` |
+| `zh_hk` | 香港繁體中文 | `zh-HK` |
+| `zh_mo` | 澳門繁體中文 | `zh-MO` |
+| `zh_cn` | 中國簡體中文 | `zh-CN` |
+| `zh_sg` | 新加坡簡體中文 | `zh-SG` |
+
+瀏覽器的 `zh-TW`、`zh-HK`、`zh-MO`、`zh-CN`、`zh-SG` 會選到對應地區，
+也可在語言選單自行選擇。單獨的 `zh` 或 `zh-Hant` 使用原本的台灣繁體中文，
+`zh-Hans` 使用中國簡體中文；若文字系統與地區衝突，以文字系統為準。
+既有的 `zh` 偏好仍代表台灣繁體中文，且儲存的語言選擇優先於瀏覽器語言。
 
 ## Development
 
